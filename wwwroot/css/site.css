@@ -1,0 +1,115 @@
+/* ===== General ===== */
+body {
+    background-color: #f4f6f9;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+/* ===== Login ===== */
+.login-body {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #1e7e34, #28a745);
+}
+
+.login-card {
+    background: #fff;
+    padding: 2.5rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.2);
+    width: 100%;
+    max-width: 380px;
+}
+
+.login-icon {
+    font-size: 2.5rem;
+}
+
+/* ===== Layout con sidebar ===== */
+.app-wrapper {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 250px;
+    background: #1c2b1f;
+    color: #fff;
+    flex-shrink: 0;
+    padding-bottom: 2rem;
+}
+
+.sidebar-brand {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    padding: 1.25rem 1rem;
+    border-bottom: 1px solid rgba(255,255,255,.1);
+}
+
+.sidebar-menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar-menu li a {
+    display: flex;
+    align-items: center;
+    gap: .6rem;
+    color: #d7ded8;
+    text-decoration: none;
+    padding: .65rem 1.25rem;
+    font-size: .92rem;
+    transition: background .15s;
+}
+
+.sidebar-menu li a:hover {
+    background: #28a745;
+    color: #fff;
+}
+
+.sidebar-section {
+    text-transform: uppercase;
+    font-size: .7rem;
+    letter-spacing: .05em;
+    color: #7c8a7e;
+    padding: 1rem 1.25rem .35rem;
+}
+
+.main-content {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.topbar {
+    background: #fff;
+    padding: .85rem 1.5rem;
+    border-bottom: 1px solid #e5e7eb;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.content-body {
+    padding: 1.5rem;
+}
+
+/* ===== Tarjetas de estadisticas ===== */
+.card-stat {
+    color: #fff;
+    border-radius: 10px;
+    padding: 1.25rem;
+}
+
+.stat-value {
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+.stat-label {
+    font-size: .85rem;
+    opacity: .9;
+}
