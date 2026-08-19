@@ -18,7 +18,7 @@ namespace MinimarketABC.Models
         [Required, StringLength(50)]
         public string Usuario { get; set; } = string.Empty;
 
-        // Se guarda con PasswordHasher<Trabajador> de ASP.NET Core, nunca en texto plano
+        // Hash pa la contra, no es textito plano
         [Required]
         public string PasswordHash { get; set; } = string.Empty;
 

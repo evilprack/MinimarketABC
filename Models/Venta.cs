@@ -12,7 +12,7 @@ namespace MinimarketABC.Models
 
         public DateTime Fecha { get; set; } = DateTime.Now;
 
-        // Nullable: no todas las ventas requieren cliente (ej. ticket)
+        // Nullable: las ventas pueden ser para clientes ocasionales (sin ningun tipo de comprobante mas alla de boleta)
         public int? ClienteId { get; set; }
         public Cliente? Cliente { get; set; }
 
